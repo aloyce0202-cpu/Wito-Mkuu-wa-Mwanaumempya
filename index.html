@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="sw">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wito Mkuu wa Mwanaume</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=Lora:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    <style>
+        /* CSS3 - Design & Responsiveness */
+        :root {
+            --bg-color: #f4f7f6;
+            --card-bg: #ffffff;
+            --text-color: #2d3436;
+            --primary-color: #0984e3;
+            --accent-color: #6c5ce7;
+            --border-color: #dfe6e9;
+            --header-footer-bg: #2d3436;
+            --header-footer-text: #ffffff;
+        }
+
+        [data-theme="dark"] {
+            --bg-color: #1a1a1a;
+            --card-bg: #2d2d2d;
+            --text-color: #e0e0e0;
+            --primary-color: #74b9ff;
+            --border-color: #444;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            transition: background-color 0.3s, color 0.3s;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            line-height: 1.6;
+        }
+
+        header {
+            background-color: var(--header-footer-bg);
+            color: var(--header-footer-text);
+            padding: 2rem 1rem;
+            text-align: center;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+
+        .controls {
+            position: sticky;
+            top: 0;
+            background: var(--card-bg);
+            padding: 10px;
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            border-bottom: 1px solid var(--border-color);
+            z-index: 1000;
+        }
+
+        button {
+            padding: 8px 15px;
+            cursor: pointer;
+            border: none;
+            border-radius: 5px;
+            background: var(--primary-color);
+            color: white;
+            font-weight: bold;
+        }
+
+        main {
+            max-width: 800px;
+            margin: 2rem auto;
+            padding: 0 1rem;
+        }
+
+        article {
+            background: var(--card-bg);
+            padding: 2.5rem;
+            border-radius: 12px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+        }
+
+        h1 {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+            color: var(--primary-color);
+            text-align: center;
+        }
+
+        h2 {
+            margin-top: 2rem;
+            color: var(--accent-color);
+            border-left: 5px solid var(--accent-color);
+            padding-left: 15px;
+        }
+
+        .module-section {
+            margin-bottom: 2rem;
+            padding: 1.5rem;
+            border: 1px solid var(--border-color);
+            border-radius: 8px;
+        }
+
+        .module-title {
+            font-weight: 800;
+            color: var(--primary-color);
+            display: block;
+            margin-bottom: 0.5rem;
+        }
+
+        .conclusion-box {
+            background: linear-gradient(135deg, #6c5ce7, #0984e3);
+            color: white;
+            padding: 2rem;
+            border-radius: 10px;
+            margin-top: 3rem;
+        }
+
+        footer {
+            text-align: center;
+            padding: 3rem 1rem;
+            background: var(--header-footer-bg);
+            color: var(--header-footer-text);
+            margin-top: 4rem;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 600px) {
+            h1 { font-size: 1.8rem; }
+            article { padding: 1.5rem; }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Wito Mkuu wa Mwanaume</h1>
+    <p><i>The Ultimate Call to Action</i></p>
+</header>
+
+<div class="controls">
+    <button onclick="toggleTheme()">🌓 Badili Mwanga/Giza</button>
+    <button onclick="changeFontSize(1)">A+</button>
+    <button onclick="changeFontSize(-1)">A-</button>
+</div>
+
+<main id="article-content">
+    <article>
+        <section>
+            <p style="font-size: 1.2rem; font-style: italic; margin-bottom: 2rem; text-align: center;">
+                "Wito mkuu wa mwanaume si kutawala kwa mabavu, bali ni Kuongoza kwa Huduma na Hekima."
+            </p>
+
+            <div class="module-section">
+                <span class="module-title">Wito wa Uwajibikaji (Moduli ya 1)</span>
+                <p>Kuwa mwanaume ambaye uwepo wake unaleta usalama. Wito wako ni kutengeneza mazingira ambayo mkeo anajisikia fahari kukuheshimu kwa sababu unamjali, unamlinda, na unaiwezesha familia yako kustawi.</p>
+            </div>
+
+            <div class="module-section">
+                <span class="module-title">Wito wa Utambuzi (Moduli ya 2)</span>
+                <p>Kuwa mwanaume anayesoma alama za nyakati. Wito wako ni kujenga uhusiano wa karibu na mkeo kiasi kwamba utii wake uwe ni matokeo ya imani aliyonayo kwako, na si hofu ya mamlaka yako.</p>
+            </div>
+
+            <div class="module-section">
+                <span class="module-title">Wito wa Uongozi wa Mfano (Moduli ya 3)</span>
+                <p>Kuwa kipimo cha kile unachotaka kukiona. Huwezi kupima utii wa mkeo ikiwa wewe hupimiki katika uaminifu na msimamo wako. Wito wako ni kuwa kiongozi anayestahili kufuatwa.</p>
+            </div>
+
+            <div class="module-section">
+                <span class="module-title">Wito wa Kujiamini na Unyenyekevu (Moduli ya 4)</span>
+                <p>Kuwa mwanaume imara asiyetikiswa na mafanikio ya mkewe. Wito wako ni kuwa "kichwa" kinachofikiri na kuratibu, hata kama "mwili" (mke) una nguvu kubwa ya kiuchumi au kielimu. Thamani yako haitokani na ukubwa wa mfuko wako, bali ukubwa wa hekima na maono yako.</p>
+            </div>
+        </section>
+
+        <section class="conclusion-box">
+            <h2>Pongezi za Hitimisho</h2>
+            <p><strong>Hongera Sana kwa Kumaliza Moduli Zote Nne!</strong></p>
+            <p>Kwa kukamilisha kozi hii ya "Mazungumzo na Wanaume Wenye Matokeo," umeonesha kuwa wewe ni mwanaume wa tofauti:</p>
+            <ul style="margin-left: 20px; margin-top: 10px;">
+                <li><strong>Umeonesha Unyenyekevu:</strong> Kujifunza ni ishara kwamba unathamini familia yako kuliko "ego" yako.</li>
+                <li><strong>Umeonesha Maono:</strong> Unajua kuwa familia imara ndiyo msingi wa jamii na taifa imara.</li>
+                <li><strong>Umejiandaa Kuwa Shujaa:</strong> Mashujaa wa kweli wanaonekana nyumbani kwao kupitia hekima na upendo.</li>
+            </ul>
+        </section>
+
+        <section style="margin-top: 2rem;">
+            <p>Mabadiliko ya kweli yanaanza sasa unapoenda kuyaishi haya uliyoyasikia. Nenda kachote heshima kupitia upendo, na nenda ukastawi pamoja na mkeo bila hofu.</p>
+            <p style="margin-top: 1.5rem; font-weight: bold; font-size: 1.1rem; color: var(--primary-color);">Kila la heri, Mwanaume wa Matokeo!</p>
+        </section>
+    </article>
+</main>
+
+<footer>
+    <p>Imeandaliwa na: <strong>Pastor Aloyce, Disciples Community Church Kisesa Mwanza-0757 344 860</strong></p>
+    <p>&copy; 17 April 2026 Mazungumzo na Wanaume Wenye Matokeo, Shiloh International Church Magu Mjini</p>
+</footer>
+
+<script>
+    // JavaScript - Functionality
+    
+    // Dark Mode Toggle
+    function toggleTheme() {
+        const body = document.body;
+        const currentTheme = body.getAttribute('data-theme');
+        if (currentTheme === 'dark') {
+            body.removeAttribute('data-theme');
+        } else {
+            body.setAttribute('data-theme', 'dark');
+        }
+    }
+
+    // Font Size Adjustment
+    let currentFontSize = 16;
+    function changeFontSize(step) {
+        currentFontSize += step;
+        if (currentFontSize < 12) currentFontSize = 12;
+        if (currentFontSize > 24) currentFontSize = 24;
+        document.getElementById('article-content').style.fontSize = currentFontSize + 'px';
+    }
+</script>
+
+</body>
+</html>
